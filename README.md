@@ -1,10 +1,10 @@
-# 📊 Demand Modelling & Price Elasticity Analysis
+# Demand Modelling & Price Elasticity Analysis
 
-## 🎯 Objective
+##  Objective
 
 Analyse demand drivers and estimate price elasticity using econometric modelling.
 
-## 🧠 Techniques Used
+##  Techniques Used
 
 * Exploratory Data Analysis (EDA)
 * Log-Log Regression Modelling
@@ -12,25 +12,25 @@ Analyse demand drivers and estimate price elasticity using econometric modelling
 * Seasonal Adjustment
 * Correlation Analysis
 
-## 🛠 Tools & Technologies
+##  Tools & Technologies
 
 * R (tidyverse, ggplot2, econometrics)
 * Excel
 * Data Visualisation
 
-## 📈 Key Results
+##  Key Results
 
 * Demand is approximately **unit elastic (~ -1.0)**
 * Income positively impacts demand
 * Seasonal adjustment improved model performance (**R² from 0.35 to 0.66**)
 
-## 📁 Project Files
+##  Project Files
 
-* 📄 Report: Demand_Elasticity_Analysis_Project.pdf
-* 💻 Code: EDA_n_Regression_code.R
-* 📊 Dataset: Main.xlsx
+*  Report: Demand_Elasticity_Analysis_Project.pdf
+*  Code: EDA_n_Regression_code.R
+*  Dataset: Main.xlsx
 
-## 📌 Project Context
+##  Project Context
 
 Coursework project – MSc FinTech & Policy, University of Surrey
 Analysis and modelling conducted independently by the author.
